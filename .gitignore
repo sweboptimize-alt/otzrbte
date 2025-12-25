@@ -1,0 +1,75 @@
+```
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build and dependency directories
+node_modules/
+bower_components/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# Logs
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Temporary folders
+tmp/
+temp/
+
+# Environment variables
+.env*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled CSS, JS, images
+bitrix/templates/*/assets/css/*.css.map
+bitrix/templates/*/assets/js/*.min.js
+bitrix/templates/*/assets/js/*.min.js.map
+
+# Compressed files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.rar
+*.7z
+
+# Font files (if they are build artifacts)
+bitrix/templates/*/assets/fonts/*.eot
+bitrix/templates/*/assets/fonts/*.svg
+bitrix/templates/*/assets/fonts/*.ttf
+bitrix/templates/*/assets/fonts/*.woff
+bitrix/templates/*/assets/fonts/*.woff2
+
+```
